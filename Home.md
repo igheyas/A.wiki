@@ -14,7 +14,7 @@
 
 3) [MCMC](https://github.com/igheyas/MCMC/wiki)
 
-4) [Power BI](https://github.com/[igheyas/Power-BI](https://github.com/igheyas/Power-BI))
+4) [Power BI](https://github.com/igheyas/Power-BI/wiki)
 
 # Package 3
 
