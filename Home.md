@@ -1,0 +1,14 @@
+# Package 1
+
+1) TensorFlow
+2) R
+3) SQL
+4) Linear Programming/Mixed Integer Programming/ Non-Linear Programming
+
+# Package 2
+
+1)Pyomo
+2)R
+3) MCMC
+4) Power BI
+
