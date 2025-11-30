@@ -20,6 +20,10 @@
 
 1) [Pytorch]((https://github.com/igheyas/RTutorial/wiki))
 
+2) [Statistics]()
+
+
+
 
 # Package 4
 
@@ -33,7 +37,7 @@
 
 1)[Numpy]((https://github.com/igheyas/RTutorial/wiki))
 
-2)[Azure Tutorial]()
+2)[Azure Tutorial](https://github.com/igheyas/Azure/wiki)
 
 
 # Package 7
