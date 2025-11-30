@@ -2,8 +2,9 @@
 
 1) [TensorFlow](https://github.com/igheyas/Python_YouTubeTutorial/wiki)
 2) R
-3) SQL
-4) Linear Programming/Mixed Integer Programming/ Non-Linear Programming
+3) [SQL](https://github.com/igheyas/SQL_Youtube/wiki)
+
+4) [Linear Programming/Mixed Integer Programming/ Non-Linear Programming]()
 
 # Package 2
 
