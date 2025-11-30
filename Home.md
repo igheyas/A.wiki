@@ -1,13 +1,13 @@
 # Package 1
 
-1) TensorFlow
+1) [TensorFlow](https://github.com/igheyas/Python_YouTubeTutorial/wiki)
 2) R
 3) SQL
 4) Linear Programming/Mixed Integer Programming/ Non-Linear Programming
 
 # Package 2
 
-1)Pyomo
+1)[Pyomo](https://github.com/igheyas/Python_YouTubeTutorial/wiki)
 
 2)R
 
