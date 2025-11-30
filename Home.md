@@ -4,7 +4,7 @@
 2) R
 3) [SQL](https://github.com/igheyas/SQL_Youtube/wiki)
 
-4) [Linear Programming/Mixed Integer Programming/ Non-Linear Programming]()
+4) [Linear Programming/Mixed Integer Programming/ Non-Linear Programming](https://github.com/igheyas/Linear-Programming/wiki)
 
 # Package 2
 
