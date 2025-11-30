@@ -33,12 +33,14 @@
 
 1)[Numpy]((https://github.com/igheyas/RTutorial/wiki))
 
+2)[Azure Tutorial]()
+
 
 # Package 7
 
 1) [Basic Python]((https://github.com/igheyas/RTutorial/wiki))
 
-2) [AWS]()
+2) [AWS](https://github.com/igheyas/AWS/wiki)
 
 
 
