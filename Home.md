@@ -20,7 +20,7 @@
 
 1) [Pytorch]((https://github.com/igheyas/RTutorial/wiki))
 
-2) [Statistics]()
+2) [Statistics](https://github.com/igheyas/statistics/wiki)
 
 
 
