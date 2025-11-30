@@ -11,7 +11,7 @@
 
 2)R
 
-3) MCMC
+3) [MCMC](https://github.com/igheyas/MCMC/wiki)
 
 4) [Power BI](https://github.com/[igheyas/Power-BI](https://github.com/igheyas/Power-BI))
 
