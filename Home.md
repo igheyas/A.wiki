@@ -16,3 +16,32 @@
 
 4) [Power BI](https://github.com/[igheyas/Power-BI](https://github.com/igheyas/Power-BI))
 
+# Package 3
+
+1) [Pytorch]((https://github.com/igheyas/RTutorial/wiki))
+
+
+# Package 4
+
+1)[Scikit Learn]((https://github.com/igheyas/RTutorial/wiki))
+
+
+# Package 5
+1) [Pandas]((https://github.com/igheyas/RTutorial/wiki))
+
+# Package 6
+
+1)[Numpy]((https://github.com/igheyas/RTutorial/wiki))
+
+
+# Package 7
+
+1) [Basic Python]((https://github.com/igheyas/RTutorial/wiki))
+
+2) [AWS]()
+
+
+
+
+
+
