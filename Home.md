@@ -23,7 +23,9 @@
 
 2) [R](https://github.com/igheyas/RTutorial/wiki)
 
-3) [Statistics](https://github.com/igheyas/statistics/wiki)
+3) [SQL](https://github.com/igheyas/SQL_Youtube/wiki)
+
+4) [Statistics](https://github.com/igheyas/statistics/wiki)
 
 
 
