@@ -18,9 +18,12 @@
 
 # Package 3
 
-1) [Pytorch]((https://github.com/igheyas/RTutorial/wiki))
+1) [Pytorch]((https://github.com/igheyas/Python_YouTubeTutorial/wiki)
 
-2) [Statistics](https://github.com/igheyas/statistics/wiki)
+
+2) [R](https://github.com/igheyas/RTutorial/wiki)
+
+3) [Statistics](https://github.com/igheyas/statistics/wiki)
 
 
 
